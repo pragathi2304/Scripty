@@ -14,11 +14,6 @@ Scripty is an AI-powered multilingual handwriting recognition and language learn
 
 The platform combines deep learning, computer vision, and full-stack web development to provide an interactive handwriting learning experience. Users can draw characters on a digital canvas, receive recognition feedback, track their progress, and identify characters that require additional practice.
 
-## Live Demo
-
-**Application:** https://scripty-beryl.vercel.app
-
-**GitHub Repository:** https://github.com/pragathi2304/Scripty
 
 ## Key Features
 
